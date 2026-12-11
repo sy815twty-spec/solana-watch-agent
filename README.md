@@ -9,6 +9,13 @@ abnormal — in one short brief instead of raw explorer pages.
 methods and only needs a *public* wallet address. No private key, no signing,
 no transactions.
 
+▶ **Demo video (101s):** https://www.youtube.com/watch?v=HayybdSlixo
+
+**Live-verified 2026-12-11:** pointed at a large public exchange hot wallet,
+the agent priced **$2,011,060.73** of positions (USDC ≈ $1.98M, USDT ≈ $23k,
+SOL 66.36) and returned a **WARN** brief flagging SOL's −5.1% 24h move —
+3,806 unpriced tokens summarised by count, never silently dropped.
+
 ## What it detects
 
 - **Sharp moves** — any priced position moving ≥5% in 24h (configurable),
